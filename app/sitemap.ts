@@ -11,6 +11,8 @@ const ROUTES: Array<{ path: string; priority: number }> = [
   { path: '/read', priority: 0.8 },
   { path: '/quiet-questions', priority: 0.8 },
   { path: '/private-journal', priority: 0.8 },
+  { path: '/privacy', priority: 0.3 },
+  { path: '/terms', priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

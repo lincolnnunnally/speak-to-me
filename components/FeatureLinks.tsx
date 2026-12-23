@@ -22,6 +22,14 @@ export function FeatureLinks({ current }: { current?: FeatureKey }) {
           </li>
         ))}
       </ul>
+      <p className="mt-4 flex gap-5 text-xs">
+        <Link href="/privacy" className="text-soft hover:underline underline-offset-2">
+          Privacy
+        </Link>
+        <Link href="/terms" className="text-soft hover:underline underline-offset-2">
+          Terms
+        </Link>
+      </p>
     </nav>
   );
 }
